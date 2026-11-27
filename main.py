@@ -1,7 +1,7 @@
 import json
 import os
 from datetime import datetime
-
+from ai_engine import amir_engine
 MEMORY_FILE = "amir_memory.json"
 
 def load_memory():
@@ -40,8 +40,7 @@ def amir_ai():
             save_memory(memory)
             print("ذخیره شد امیر!")
             continue
-
-        print("پیامت دریافت شد. برای پاسخ هوشمند باید موتور هوش مصنوعی متصل شود.")
+                print(amir_engine.ask(message))
 
 if __name__ == "__main__":
     amir_ai()
